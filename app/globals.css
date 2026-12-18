@@ -1,0 +1,54 @@
+@import 'tailwindcss';
+
+/* Design tokens (from the Figma variables) */
+@theme {
+  --font-sans: var(--font-geist-sans), 'Geist', ui-sans-serif, system-ui, sans-serif;
+  --font-helper: var(--font-inter), 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+  --color-surface-raised: #ffffff;
+  --color-surface-base: #f1f0ec;
+  --color-line: #e2e0e6;            
+  --color-line-subtle: #f0eeeb;     
+  --color-ink: #353241;            
+  --color-ink-2: #5f5f69;          
+  --color-ink-3: #6c6c77;          
+  --color-action-secondary: #fafaf8;
+  --color-action-primary: #18171d;
+  --color-action-primary-hover: #2b2a33;
+  --color-disabled-bg: #e5e5e8;
+  --color-disabled-fg: #a6a6ad;
+  --color-danger: #db332e;
+  --color-error-text: #9c2226;
+  --color-error-border: #e5484d;
+  --shadow-elev-card: 0 4px 16px 0 #0000000f;
+  --shadow-elev-modal: 0 12px 40px 0 #00000040;
+
+  --radius-ds-sm: 8px;
+  --radius-ds-md: 12px;
+  --radius-ds-xl: 24px;
+
+  --shadow-elev-md: 0 4px 12px 0 #00000014;
+
+  --text-subheading-lg: 20px;
+  --text-subheading-lg--line-height: 28px;
+  --text-subheading: 18px;
+  --text-subheading--line-height: 28px;
+  --text-body: 16px;
+  --text-body--line-height: 24px;
+  --text-caption: 12px;
+  --text-caption--line-height: 16px;
+}
+
+@layer base {
+  html, body { height: 100%; }
+  body { @apply bg-white font-sans text-body text-ink antialiased; }
+  button { cursor: pointer; }
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #ffffff inset;
+  -webkit-text-fill-color: #353241;
+  caret-color: #353241;
+}
