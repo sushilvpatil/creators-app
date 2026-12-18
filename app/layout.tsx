@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import { Inter, Figtree, DM_Sans, Urbanist } from 'next/font/google';
 import { GeistSans } from 'geist/font/sans';
-// @ts-expect-error Next.js processes this global stylesheet at build time.
 import './globals.css';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
